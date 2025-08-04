@@ -1,6 +1,8 @@
 * {
   padding: 0%;
   margin: 0%;
+  font-size: 17px;
+  font-family: Arial, Helvetica, sans-serif;
 }
 
 body {
@@ -19,9 +21,49 @@ body {
   padding: 15px;
   margin-right: 15px;
   width: 100%;
+  border: 2px solid;
   cursor: pointer;
 }
 
 .sidebar {
+  padding: 45px;
+  width: 25%;
+  border-right: 1px solid grey;
+}
 
+
+
+.contact-list {
+  margin-left: 15px;
+  margin-right: 10px;
+}
+
+
+.header {
+  display: flex;
+  padding: 20px;
+  align-content: center;
+  width: 100%;
+  gap: 10px;
+}
+
+.chat-messages {
+  flex-direction: column;
+  display: flex;
+  margin-bottom: 12px;
+  height: 85%;
+}
+
+.send-message {
+  padding: 5px;
+  margin-left: 10px;
+  gap: 15px;
+  
+}
+
+.chat-actions {
+  padding: 20px;
+  display: flex;
+  justify-content: end;
+  gap: 15px;
 }
