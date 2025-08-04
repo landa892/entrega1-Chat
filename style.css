@@ -58,7 +58,7 @@ body {
   padding: 5px;
   margin-left: 10px;
   gap: 15px;
-  
+
 }
 
 .chat-actions {
@@ -66,4 +66,5 @@ body {
   display: flex;
   justify-content: end;
   gap: 15px;
+  cursor: pointer;
 }
