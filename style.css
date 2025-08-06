@@ -183,10 +183,6 @@ img {
 }
 
 @media (max-width: 480px) {
-  .all-chats {
-    flex-direction: column;
-  }
-
   .sidebar {
     width: 100%;
     height: auto;
@@ -195,7 +191,6 @@ img {
   }
 
   .aiden {
-    border-left: none;
-    border-top: 2px solid #e8e8e8;
+    display: none;
   }
 }
