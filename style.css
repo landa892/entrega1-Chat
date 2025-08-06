@@ -62,8 +62,16 @@ img {
   margin-right: 10px;
 }
 
-.activity {
+.online::before {
   margin-top: 7px;
+  content: "🟢​";
+  width: 5px;
+}
+
+.offline::before {
+  margin-top: 7px;
+  content: "🔴​";
+  width: 5px;
 }
 
 .header {
@@ -91,9 +99,12 @@ img {
   gap: 10px;
   padding: 30px;
   background: #f6f8f9;
-  width: 100vh;
+  width: 100%;
 }
 
+.timestamp {
+  color: rgb(136, 141, 150);
+}
 
 .action-buttons {
   background-color: transparent;
@@ -169,4 +180,22 @@ img {
   padding: 8px 16px;
   font-size: 20px;
   cursor: pointer;
+}
+
+@media (max-width: 480px) {
+  .all-chats {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    height: auto;
+    border-right: none;
+    border-bottom: 1px solid white;
+  }
+
+  .aiden {
+    border-left: none;
+    border-top: 2px solid #e8e8e8;
+  }
 }
